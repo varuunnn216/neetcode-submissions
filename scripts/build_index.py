@@ -38,7 +38,7 @@ def main() -> None:
             )
             lines.append(f"| [{title(prob.name)}](https://neetcode.io/problems/{prob.name}) | {links} |")
         lines.append("")
-    lines.insert(3, f"**{total} problems solved.**\n")
+    lines.insert(4, f"**{total} problems solved.**\n")
     (ROOT / "SOLVED.md").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     print(f"Wrote SOLVED.md with {total} problems")
 
