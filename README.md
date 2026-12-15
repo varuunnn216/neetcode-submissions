@@ -2,6 +2,8 @@
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
+**Progress:** see [SOLVED.md](SOLVED.md) for every solved problem, grouped by topic (regenerate with `python scripts/build_index.py`).
+
 ---
 
 ## What is this?
